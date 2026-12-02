@@ -50,3 +50,11 @@ caption{
     border-radius: 15px;
     padding: 5px;
 }
+
+a[target="_blank"]{
+    border: 1px solid cyan
+}
+
+tr > th{
+    background-color: rgb(255, 132, 255);
+}
