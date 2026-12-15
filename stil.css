@@ -1,11 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
+* {box-sizing: border-box;}
 
 body{
     background-color: #E0AAFF; /*Možemo kliktat na onaj prozor gore tekst i onda mijenja format*/ /*Lakše će biti s hsl nego s rgb*/
     color: #7B2CBF;
     font-family: "Open Sans", sans-serif, Arial, serif;
     text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
 }
 
 h1{

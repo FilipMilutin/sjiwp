@@ -1,4 +1,4 @@
-* { box-sizing: border-box; } /*Border box kaze svim elementima da ne gleda width+borer+padding; ako je vise od 200 onda da ignorira width*/
+* { box-sizing: border-box; } /*Border box kaze svim elementima da ne gleda width+borer+padding; ako je vise od 200 onda da ignorira width. FM:Smanji content*/
 
 
 body {
