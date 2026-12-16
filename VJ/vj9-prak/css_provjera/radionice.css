@@ -11,15 +11,15 @@ header {
     color: white;
     text-align: center;
     margin: 0px; /* POPRAVAK: Postavljena margina na 0px sa svih strana da dodiruje rubove prozora.*/
-    padding:20px; /* POPRAVAK: Dodan padding da bi postojao razmak od gornjeg i donjeg ruba*/
+    padding:20px 0px; /* POPRAVAK: Dodan padding da bi postojao razmak od gornjeg i donjeg ruba*/
 }
 
-header h1 { /* FM: trebam se ovdje vratiti da nešto vidim vezano uz margin*/
+header h1 {
     margin: 0;
     font-size: 38px;
 }
 
-.podnaslov { /* POPRAVAK: Dodana točka da se odnosiu na klasu podnaslov i da se primjene pravila*/
+.podnaslov { /* POPRAVAK: Dodana točka da se odnosi na klasu podnaslov i da se primjene pravila (bilo je #)*/
     margin: 5px 0 0;
     font-style: italic;
 }
@@ -35,7 +35,7 @@ nav p {
     margin: 0;
 }
 
-nav > p > a { /* POPRAVAK: nedostajalo je "> p" kako bi se odnosilo na anchor element pod paragrafom*/
+p > a { /* POPRAVAK: zamijenjen "nav" s "p"*/
     color: white;
     font-weight: bold;
     text-decoration: none;
@@ -47,12 +47,13 @@ main {
     padding: 0 20px;
 }
 
-h2 h3 {
+h2, #prijava > h3 { /* h3 je trebao biti uređen samo pod elementom s #prijava*/
     font-family: Georgia, serif;
     color: #264653;
 }
 
-.obavijest {
+
+#obavijest { /*POPRAVAK: Zamijenjena točka s # jer je ID*/
     background-color: #ffe8a3;
     border: 2px solid #e9b949;
     padding: 10px 20px;
@@ -60,13 +61,14 @@ h2 h3 {
     text-align: center;
 }
 
-article {
+article { /* POPRAVAK: nedostaje solid*/
     background-color: white;
-    border: 1px #d9d4c7;
+    border: 1px solid #d9d4c7;
     border-left: 6px solid #e9c46a;
     border-radius: 10px;
     padding: 15px 25px;
     padding-bottom: 20px;
+    margin: 20px 0px;
 }
 
 .termin {
@@ -78,7 +80,7 @@ article {
     background-color: #2a9d8f;
     color: white;
     font-weight: bold;
-    padding: 12px 3px;
+    padding: 3px 12px; /* POPRAVAK: Zamijenjene dimenzije. Prvi se broj odnosi na gornji i donji padding, dok se drugi odnosi na lijevi i desni*/
     border-radius: 20px;
 }
 
@@ -87,7 +89,7 @@ article {
     text-decoration: line-through;
 }
 
-a[target="blank"] {
+a[target="_blank"] { /*POPRAVAK: nedostaje _*/
     color: #e76f51;
     font-weight: bold;
 }
