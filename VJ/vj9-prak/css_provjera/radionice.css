@@ -35,7 +35,7 @@ nav p {
     margin: 0;
 }
 
-p > a { /* POPRAVAK: zamijenjen "nav" s "p"*/
+nav > p > a { /* POPRAVAK: nakon nav dodano ">p"*/
     color: white;
     font-weight: bold;
     text-decoration: none;
@@ -47,7 +47,7 @@ main {
     padding: 0 20px;
 }
 
-h2, #prijava > h3 { /* h3 je trebao biti uređen samo pod elementom s #prijava*/
+h2, section h3 { /* h3 je trebao biti uređen samo pod elementom s #prijava*/
     font-family: Georgia, serif;
     color: #264653;
 }
@@ -61,9 +61,9 @@ h2, #prijava > h3 { /* h3 je trebao biti uređen samo pod elementom s #prijava*/
     text-align: center;
 }
 
-article { /* POPRAVAK: nedostaje solid*/
+article {
     background-color: white;
-    border: 1px solid #d9d4c7;
+    border: 1px solid #d9d4c7; /* POPRAVAK: nedostaje solid*/
     border-left: 6px solid #e9c46a;
     border-radius: 10px;
     padding: 15px 25px;
@@ -103,4 +103,15 @@ footer {
 
 footer a {
     color: #2a9d8f;
+}
+
+
+article > h3{
+    color: #e76f51;
+    margin-bottom: 10px;
+}
+
+section > p{
+    border-left: 4px solid #2a9d8f;
+    padding-left: 12px;
 }
