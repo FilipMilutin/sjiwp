@@ -47,7 +47,7 @@ main {
     padding: 0 20px;
 }
 
-h2, section h3 { /* h3 je trebao biti uređen samo pod elementom s #prijava*/
+h2, section h3 { /* h3 je trebao biti pod elementom section, a h2 odvojen*/
     font-family: Georgia, serif;
     color: #264653;
 }
