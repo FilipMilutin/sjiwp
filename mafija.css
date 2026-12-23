@@ -1,0 +1,14 @@
+/* CSS Mafija: umjesto ime upiši id svoje kuće s listića */
+
+#filip {
+    background: lightgreen;
+}
+
+#filip > .krov{
+    background-color: purple;
+}
+
+
+#filip > .zid{
+    background-color: rgb(194, 128, 194);
+}
